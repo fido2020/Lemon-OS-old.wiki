@@ -1,0 +1,3 @@
+If you for any reason want to compile Lemon yourself or want to use the same compiler, assembler and linker, you will need cygwin, a GCC cross-compiler and nasm.
+
+To start off download [Cygwin](https://cygwin.com/setup-x86.exe) and [NASM](http://www.nasm.us/pub/nasm/releasebuilds/2.12.02/win32/nasm-2.12.02-win32.zip). Start with extracting nasm zip contents into \path\to\cygwin\nasm . Now you have two options - either to make your own cross compiler [see here](http://wiki.osdev.org/GCC_Cross-Compiler) (Make sure you enable c++) or to download an existing one
